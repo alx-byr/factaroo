@@ -60,7 +60,8 @@
                 </div>
             </article>
         </div>
-        <p class="note">Alle Preise inkl. 20 % USt. Das Abo verlängert sich automatisch und ist jederzeit zum Ende der Laufzeit kündbar.</p>
+        <!-- TODO Rechtstext: Hinweis zu Preisen / Abo-Verlängerung (selbst schreiben, Basis: Folien) -->
+        <p class="placeholder">Platzhalter: Hinweis zu Preisen und Abo – Text folgt.</p>
     </section>
 
     <section aria-labelledby="themen">
@@ -95,15 +96,18 @@
 
             <div class="checkbox-field">
                 <input type="checkbox" id="agb" name="agb" required>
-                <label for="agb">Ich akzeptiere die <a href="lizenz.html">Lizenzbedingungen (EULA)</a> und habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen.</label>
+                <!-- TODO Rechtstext: Zustimmung Lizenz / Datenschutz -->
+                <label for="agb" class="placeholder-inline">Platzhalter: Zustimmung zu <a href="lizenz.html">Lizenz</a> und <a href="datenschutz.html">Datenschutz</a> – Text folgt.</label>
             </div>
 
             <div class="checkbox-field" id="widerruf-field">
                 <input type="checkbox" id="widerruf" name="widerruf" required>
-                <label for="widerruf">Ich stimme zu, dass Factaroo vor Ablauf der Widerrufsfrist mit der Bereitstellung der digitalen Inhalte beginnt. Mir ist bekannt, dass ich damit mein Rücktrittsrecht verliere (§ 18 Abs. 1 Z 11 FAGG).</label>
+                <!-- TODO Rechtstext: ggf. weitere Zustimmung beim Kauf (nur Premium) -->
+                <label for="widerruf" class="placeholder-inline">Platzhalter: weitere Zustimmung beim Kauf – Text folgt.</label>
             </div>
 
-            <button type="submit" class="button" id="order-button">Zahlungspflichtig bestellen</button>
+            <!-- TODO Rechtstext: Beschriftung des Bestell-Buttons festlegen -->
+            <button type="submit" class="button" id="order-button">Bestellen</button>
         </form>
 
         <p id="order-result" class="success" aria-live="polite" hidden></p>

@@ -329,3 +329,104 @@ section {
 [hidden] {
     display: none !important;
 }
+
+/* ---------- Platzhalter (werden am Ende durch eigene Texte ersetzt) ---------- */
+.placeholder {
+    border: 2px dashed #8A7666;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    font-style: italic;
+}
+
+.placeholder-inline {
+    font-style: italic;
+}
+
+/* ---------- Rechtsseiten (Impressum, Datenschutz, Lizenz, Medien, Barrierefreiheit) ---------- */
+.legal {
+    max-width: 48rem;
+}
+
+.legal .meta {
+    margin-top: -0.5rem;
+    font-size: 0.95rem;
+}
+
+.legal section {
+    margin-bottom: 2rem;
+}
+
+.legal h2 {
+    margin-top: 2.5rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 3px solid var(--accent);
+}
+
+.legal h3 {
+    margin-top: 1.5rem;
+}
+
+.legal ul,
+.legal ol {
+    padding-left: 1.5rem;
+}
+
+.legal li {
+    margin-bottom: 0.4rem;
+}
+
+.legal address {
+    font-style: normal;
+    background: #FFFFFF;
+    border-left: 6px solid var(--primary);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+}
+
+.legal dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.4rem 1.5rem;
+}
+
+.legal dt {
+    font-weight: 700;
+}
+
+.legal dd {
+    margin: 0;
+}
+
+.legal table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #FFFFFF;
+    margin: 1rem 0;
+}
+
+.legal th,
+.legal td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #C9B6A4;
+}
+
+.legal th {
+    background: #F3D9BF;
+}
+
+.legal caption {
+    text-align: left;
+    font-weight: 700;
+    padding-bottom: 0.5rem;
+}
+
+@media (max-width: 40rem) {
+    .legal dl {
+        grid-template-columns: 1fr;
+    }
+    .legal dd {
+        margin-bottom: 0.5rem;
+    }
+}

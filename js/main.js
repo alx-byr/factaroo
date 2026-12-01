@@ -10,12 +10,12 @@ document.querySelectorAll(".add-to-cart").forEach((button) => {
         const price = button.dataset.price;
         cartItem.textContent = `${plan} – ${price}`;
         cartStatus.textContent = `${plan} wurde in den Warenkorb gelegt.`;
-        // Gratis-Tarif: kein Kauf, daher kein Rücktrittsverzicht und andere Button-Beschriftung
+        // Gratis-Tarif: zweite Checkbox ausblenden, andere Button-Beschriftung
         const isFree = price.startsWith("0");
         const widerrufField = document.getElementById("widerruf-field");
         widerrufField.hidden = isFree;
         document.getElementById("widerruf").required = !isFree;
-        document.getElementById("order-button").textContent = isFree ? "Kostenlos registrieren" : "Zahlungspflichtig bestellen";
+        document.getElementById("order-button").textContent = isFree ? "Kostenlos registrieren" : "Bestellen";
         checkout.hidden = false;
         result.hidden = true;
         document.getElementById("warenkorb").scrollIntoView({ behavior: "smooth" });
