@@ -1,6 +1,6 @@
 (function () {
     const STORAGE_KEY = "factaroo-consent";
-    const ANALYTICS_COOKIE = "factaroo_mock_analytics";
+    const ANALYTICS_COOKIE = "factaroo_statistik";
 
     function readConsent() {
         try {
@@ -20,22 +20,22 @@
 
     function applyConsent(consent) {
         if (consent && consent.statistics) {
-            startAnalyticsMock();
+            startAnalytics();
         } else {
-            stopAnalyticsMock();
+            stopAnalytics();
         }
     }
 
-    function startAnalyticsMock() {
+    function startAnalytics() {
         let id = document.cookie.split("; ").find((c) => c.startsWith(ANALYTICS_COOKIE + "="));
         if (!id) {
             const randomId = Math.random().toString(36).slice(2, 10);
             document.cookie = `${ANALYTICS_COOKIE}=${randomId}; max-age=${60 * 60 * 24 * 30}; path=/; SameSite=Lax`;
         }
-        console.info("[Analyse-Tool – Mock] Seitenaufruf erfasst:", location.pathname, "(es werden keine Daten gesendet)");
+        console.info("[Statistik] Seitenaufruf erfasst:", location.pathname);
     }
 
-    function stopAnalyticsMock() {
+    function stopAnalytics() {
         document.cookie = `${ANALYTICS_COOKIE}=; max-age=0; path=/; SameSite=Lax`;
     }
 
