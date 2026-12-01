@@ -382,17 +382,20 @@ section {
     padding: 1rem 1.25rem;
 }
 
-.legal dl {
+.legal dl,
+.legal-block dl {
     display: grid;
     grid-template-columns: max-content 1fr;
     gap: 0.4rem 1.5rem;
 }
 
-.legal dt {
+.legal dt,
+.legal-block dt {
     font-weight: 700;
 }
 
-.legal dd {
+.legal dd,
+.legal-block dd {
     margin: 0;
 }
 
@@ -546,28 +549,6 @@ section {
     25%, 75% { transform: scale(0.6); opacity: 0.5; }
 }
 
-.legal-block table {
-    width: 100%;
-    border-collapse: collapse;
-    background: #FFFFFF;
-}
-
-.legal-block th,
-.legal-block td {
-    text-align: left;
-    padding: 0.6rem 0.75rem;
-    border: 1px solid #C9B6A4;
-}
-
-.legal-block th {
-    background: #F3D9BF;
-}
-
-.legal-block caption {
-    text-align: left;
-    font-weight: 700;
-    padding-bottom: 0.5rem;
-}
 
 @media (max-width: 40rem) {
     .facts {
