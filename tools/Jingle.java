@@ -19,9 +19,9 @@ public class Jingle {
         parts.add(silence(0.05));
         parts.add(hop(440, 880, 0.12));
         parts.add(silence(0.08));
-        parts.add(tone(659.25, 0.18, 0.45, 8));
-        parts.add(tone(783.99, 0.18, 0.45, 8));
-        parts.add(tone(1046.5, 1.1, 0.5, 3.5));
+        parts.add(tone(329.63, 0.16, 0.45, 8));
+        parts.add(tone(392.00, 0.16, 0.45, 8));
+        parts.add(tone(523.25, 0.6, 0.5, 5));
 
         double[] signal = concat(parts);
         normalize(signal, 0.8);
@@ -38,8 +38,8 @@ public class Jingle {
             double t = (double) i / SAMPLE_RATE;
             double envelope = Math.min(1, t * 80) * Math.exp(-decay * t);
             double wave = Math.sin(2 * Math.PI * freq * t)
-                    + 0.3 * Math.sin(2 * Math.PI * 2 * freq * t)
-                    + 0.1 * Math.sin(2 * Math.PI * 3 * freq * t);
+                    + 0.15 * Math.sin(2 * Math.PI * 2 * freq * t)
+                    + 0.05 * Math.sin(2 * Math.PI * 3 * freq * t);
             s[i] = vol * envelope * wave;
         }
         return s;
