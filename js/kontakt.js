@@ -5,7 +5,6 @@ const checks = [
     { input: "name", error: "name-error", valid: (el) => el.value.trim() !== "" },
     { input: "contact-email", error: "email-error", valid: (el) => el.validity.valid && el.value.trim() !== "" },
     { input: "message", error: "message-error", valid: (el) => el.value.trim() !== "" },
-    { input: "privacy", error: "privacy-error", valid: (el) => el.checked },
 ];
 
 form.addEventListener("submit", (event) => {

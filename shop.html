@@ -60,7 +60,7 @@
                 </div>
             </article>
         </div>
-        <p class="placeholder">Platzhalter: Hinweis zu Preisen und Abo – Text folgt.</p>
+        <p class="note">Alle Preise sind Bruttopreise inklusive Umsatzsteuer. Versandkosten fallen nicht an.</p>
     </section>
 
     <section aria-labelledby="themen">
@@ -95,15 +95,17 @@
 
             <div class="checkbox-field">
                 <input type="checkbox" id="agb" name="agb" required>
-                <label for="agb" class="placeholder-inline">Platzhalter: Zustimmung zu <a href="lizenz.html">Lizenz</a> und <a href="datenschutz.html">Datenschutz</a> – Text folgt.</label>
+                <label for="agb">Ich akzeptiere die <a href="lizenz.html">Lizenzbedingungen (EULA)</a>.</label>
             </div>
 
             <div class="checkbox-field" id="widerruf-field">
                 <input type="checkbox" id="widerruf" name="widerruf" required>
-                <label for="widerruf" class="placeholder-inline">Platzhalter: weitere Zustimmung beim Kauf – Text folgt.</label>
+                <label for="widerruf">Ich stimme ausdrücklich zu, dass die Factaroo GmbH vor Ablauf der Rücktrittsfrist mit der Bereitstellung der digitalen Inhalte beginnt. Ich nehme zur Kenntnis, dass ich dadurch mein Rücktrittsrecht verliere (§ 18 Abs. 1 Z 11 FAGG).</label>
             </div>
 
-            <button type="submit" class="button" id="order-button">Bestellen</button>
+            <p class="note">Informationen zur Verarbeitung Ihrer Daten finden Sie in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+            <button type="submit" class="button" id="order-button">zahlungspflichtig bestellen</button>
         </form>
 
         <p id="order-result" class="success" aria-live="polite" hidden></p>

@@ -45,7 +45,7 @@
     banner.hidden = true;
     banner.innerHTML = `
         <h2 id="consent-title">Cookies &amp; Datenschutz</h2>
-        <p>Diese Website verwendet technisch notwendige Speicherungen. Mit Ihrer Einwilligung wird zusätzlich ein Statistik-Cookie gesetzt, um die Nutzung der Website auszuwerten. Die Einwilligung kann jederzeit über „Cookie-Einstellungen“ widerrufen werden. Weitere Informationen enthält die <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+        <p>Diese Website verwendet eine technisch notwendige Speicherung. Mit Ihrer Einwilligung wird zusätzlich ein Statistik-Cookie gesetzt (Speicherdauer 30 Tage), um die Nutzung der Website auszuwerten. Die Einwilligung kann jederzeit über „Cookie-Einstellungen“ widerrufen werden. Weitere Informationen enthält die <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
 
         <form class="consent-options" hidden>
             <fieldset>
@@ -56,7 +56,7 @@
                 </div>
                 <div class="checkbox-field">
                     <input type="checkbox" id="consent-statistics">
-                    <label for="consent-statistics"><strong>Statistik</strong> – statistische Auswertung der Seitenaufrufe; keine Weitergabe an Dritte</label>
+                    <label for="consent-statistics"><strong>Statistik</strong> – statistische Auswertung der Seitenaufrufe; Speicherdauer 30 Tage; keine Übermittlung an Dritte</label>
                 </div>
             </fieldset>
         </form>

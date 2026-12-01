@@ -13,7 +13,7 @@ document.querySelectorAll(".add-to-cart").forEach((button) => {
         const widerrufField = document.getElementById("widerruf-field");
         widerrufField.hidden = isFree;
         document.getElementById("widerruf").required = !isFree;
-        document.getElementById("order-button").textContent = isFree ? "Kostenlos registrieren" : "Bestellen";
+        document.getElementById("order-button").textContent = isFree ? "Kostenlos registrieren" : "zahlungspflichtig bestellen";
         checkout.hidden = false;
         result.hidden = true;
         document.getElementById("warenkorb").scrollIntoView({ behavior: "smooth" });
