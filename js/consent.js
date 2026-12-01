@@ -45,18 +45,18 @@
     banner.hidden = true;
     banner.innerHTML = `
         <h2 id="consent-title">Cookies &amp; Datenschutz</h2>
-        <p class="placeholder">Platzhalter: Hinweistext zu Cookies – Text folgt. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+        <p>Diese Website verwendet technisch notwendige Speicherungen. Mit Ihrer Einwilligung wird zusätzlich ein Statistik-Cookie gesetzt, um die Nutzung der Website auszuwerten. Die Einwilligung kann jederzeit über „Cookie-Einstellungen“ widerrufen werden. Weitere Informationen enthält die <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
 
         <form class="consent-options" hidden>
             <fieldset>
                 <legend>Kategorien</legend>
                 <div class="checkbox-field">
                     <input type="checkbox" id="consent-necessary" checked disabled>
-                    <label for="consent-necessary"><strong>Notwendig</strong> – <span class="placeholder-inline">Platzhalter: Beschreibung – Text folgt.</span> (immer aktiv)</label>
+                    <label for="consent-necessary"><strong>Notwendig</strong> – speichert die Cookie-Entscheidung; für den Betrieb der Website erforderlich (immer aktiv)</label>
                 </div>
                 <div class="checkbox-field">
                     <input type="checkbox" id="consent-statistics">
-                    <label for="consent-statistics"><strong>Statistik</strong> – <span class="placeholder-inline">Platzhalter: Beschreibung Analyse-Tool – Text folgt.</span></label>
+                    <label for="consent-statistics"><strong>Statistik</strong> – statistische Auswertung der Seitenaufrufe; keine Weitergabe an Dritte</label>
                 </div>
             </fieldset>
         </form>
