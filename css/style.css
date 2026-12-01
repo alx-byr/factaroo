@@ -1,7 +1,63 @@
+@font-face {
+    font-family: "Nunito";
+    src: url("../assets/fonts/nunito-regular.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Nunito";
+    src: url("../assets/fonts/nunito-700.woff2") format("woff2");
+    font-weight: 700;
+    font-display: swap;
+}
+
+:root {
+    --primary: #B4532A;
+    --primary-dark: #9A4521;
+    --bg: #FFF8F0;
+    --text: #2B2118;
+    --accent: #E8A33D;
+}
+
 body {
-    font-family: system-ui, sans-serif;
+    font-family: "Nunito", system-ui, sans-serif;
     margin: 0;
-    line-height: 1.5;
+    line-height: 1.6;
+    background: var(--bg);
+    color: var(--text);
+}
+
+a {
+    color: var(--primary-dark);
+}
+
+:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 2px;
+}
+
+header {
+    background: var(--primary);
+    padding: 1rem;
+}
+
+header a {
+    color: #FFFFFF;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+main {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+footer {
+    border-top: 4px solid var(--accent);
+    padding: 1rem;
+    text-align: center;
 }
 
 .skip-link {
@@ -11,4 +67,6 @@ body {
 .skip-link:focus {
     left: 1rem;
     top: 1rem;
+    background: #FFFFFF;
+    padding: 0.5rem;
 }
