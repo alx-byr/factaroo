@@ -15,9 +15,9 @@ public class Jingle {
     public static void main(String[] args) throws IOException {
         List<double[]> parts = new ArrayList<>();
 
-        parts.add(hop(392, 784, 0.18));
-        parts.add(silence(0.07));
         parts.add(hop(440, 880, 0.18));
+        parts.add(silence(0.07));
+        parts.add(hop(493.88, 987.77, 0.18));
         parts.add(silence(0.08));
         parts.add(tone(523.25, 0.16, 0.45, 8));
         parts.add(tone(659.25, 0.16, 0.45, 8));
