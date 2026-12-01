@@ -26,7 +26,102 @@
 
 <main id="main">
     <h1>Über uns &amp; unsere Marken</h1>
-    <p>Diese Seite ist in Arbeit.</p>
+
+    <section aria-labelledby="wer-wir-sind">
+        <h2 id="wer-wir-sind">Wer wir sind</h2>
+        <p class="lead">Factaroo ist ein Wiener Start-up mit einer einfachen Idee: Lernen soll in jeden Alltag passen – auch in einen vollen.</p>
+        <dl class="facts">
+            <dt>Unternehmen</dt>
+            <dd>Factaroo GmbH</dd>
+            <dt>Standort</dt>
+            <dd>Wien, Österreich</dd>
+            <dt>Gegründet</dt>
+            <dd>2026</dd>
+            <dt>Team</dt>
+            <dd>6 Personen: 2 Gründer, 2 Entwickler, 1 Content-Redakteurin, 1 Designer</dd>
+            <dt>Produkt</dt>
+            <dd>Factaroo – die Lern-App mit einem Fakt pro Tag</dd>
+            <dt>Geschäftsmodell</dt>
+            <dd>Freemium mit Premium-Abo</dd>
+        </dl>
+    </section>
+
+    <section aria-labelledby="marken">
+        <h2 id="marken">Unsere Marken</h2>
+        <!-- TODO Text: Einleitung zu den Marken (selbst schreiben, Basis: Folien "Lizenzen 2026 v2", Markenrecht) -->
+        <p class="placeholder">Platzhalter: Einleitung zu unseren Marken – Text folgt.</p>
+
+        <div class="brand-grid">
+            <article class="brand-card" aria-labelledby="marke-wortbild">
+                <h3 id="marke-wortbild">Wortbildmarke</h3>
+                <div class="brand-demo brand-demo-wordmark">
+                    <img src="assets/img/logo.svg" alt="" width="96" height="96">
+                    <span>Factaroo</span>
+                </div>
+                <p class="media-description">Darstellung: Logo mit Känguru-Maskottchen und Schriftzug „Factaroo“.</p>
+                <!-- TODO Text: Bedeutung der Wortbildmarke -->
+                <p class="placeholder">Platzhalter: Bedeutung der Marke – Text folgt.</p>
+            </article>
+
+            <article class="brand-card" aria-labelledby="marke-klang">
+                <h3 id="marke-klang">Klangmarke</h3>
+                <div class="brand-demo">
+                    <audio controls preload="none" aria-describedby="klang-beschreibung">
+                        <source src="assets/audio/factaroo-jingle.mp3" type="audio/mpeg">
+                        Dein Browser kann diese Audiodatei nicht abspielen.
+                    </audio>
+                </div>
+                <p class="media-description" id="klang-beschreibung">Beschreibung des Tons (ca. 2 Sekunden): zwei kurze, nach oben gleitende „Hüpf“-Töne, danach drei aufsteigende helle Töne (E – G – C), der letzte klingt sanft aus.</p>
+                <!-- TODO Text: Bedeutung der Klangmarke -->
+                <p class="placeholder">Platzhalter: Bedeutung der Marke – Text folgt.</p>
+            </article>
+
+            <article class="brand-card" aria-labelledby="marke-bewegung">
+                <h3 id="marke-bewegung">Bewegungsmarke</h3>
+                <div class="brand-demo hop-stage">
+                    <img id="hop-kangaroo" class="hop-kangaroo" src="assets/img/maskottchen.svg" alt="" width="120" height="120">
+                    <span class="hop-shadow" aria-hidden="true"></span>
+                </div>
+                <button type="button" class="button button-secondary" id="hop-play">Animation abspielen</button>
+                <p class="media-description">Beschreibung der Animation (ca. 1,5 Sekunden, ohne Ton): Das Känguru springt zweimal hoch, der Schatten am Boden wird dabei kleiner und wieder größer.</p>
+                <!-- TODO Text: Bedeutung der Bewegungsmarke -->
+                <p class="placeholder">Platzhalter: Bedeutung der Marke – Text folgt.</p>
+            </article>
+        </div>
+    </section>
+
+    <section aria-labelledby="nizza" class="legal-block">
+        <h2 id="nizza">Nizza-Klassen</h2>
+        <!-- TODO Text: Zuordnung der Marken zu Nizza-Klassen (Basis: Folien, Suchtool TMclass) -->
+        <table>
+            <caption>Zuordnung unserer Marken</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Klasse</th>
+                    <th scope="col">Waren / Dienstleistungen</th>
+                    <th scope="col">Betroffene Marken</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="placeholder-inline">Platzhalter</td>
+                    <td class="placeholder-inline">Platzhalter</td>
+                    <td class="placeholder-inline">Platzhalter</td>
+                </tr>
+                <tr>
+                    <td class="placeholder-inline">Platzhalter</td>
+                    <td class="placeholder-inline">Platzhalter</td>
+                    <td class="placeholder-inline">Platzhalter</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section aria-labelledby="recherche" class="legal-block">
+        <h2 id="recherche">Markenrecherche</h2>
+        <!-- TODO Text: Dokumentation der Recherche (Wortwahl, Bildwahl, Farbwahl, Positionswahl, Formwahl; Tools z. B. EUIPO eSearch, TMview) -->
+        <p class="placeholder">Platzhalter: Ergebnis der Markenrecherche – Text folgt.</p>
+    </section>
 </main>
 
 <footer>
@@ -41,5 +136,6 @@
     </nav>
     <p>© 2026 Factaroo GmbH</p>
 </footer>
+<script src="js/about.js"></script>
 </body>
 </html>

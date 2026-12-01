@@ -430,3 +430,153 @@ section {
         margin-bottom: 0.5rem;
     }
 }
+
+/* ---------- Über uns ---------- */
+.facts {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.4rem 1.5rem;
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+}
+
+.facts dt {
+    font-weight: 700;
+}
+
+.facts dd {
+    margin: 0;
+}
+
+.brand-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.brand-card {
+    background: #FFFFFF;
+    border-top: 6px solid var(--accent);
+    border-radius: 12px;
+    padding: 1.25rem;
+    box-shadow: 0 2px 6px rgba(43, 33, 24, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.brand-card h3 {
+    margin: 0;
+}
+
+.brand-card p {
+    margin: 0;
+}
+
+.brand-demo {
+    min-height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+    border-radius: 8px;
+    padding: 0.75rem;
+}
+
+.brand-demo audio {
+    width: 100%;
+}
+
+.brand-demo-wordmark {
+    gap: 0.75rem;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--primary-dark);
+}
+
+.media-description {
+    font-size: 0.95rem;
+}
+
+.brand-card .button {
+    align-self: flex-start;
+}
+
+/* Bewegungsmarke */
+.hop-stage {
+    position: relative;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.hop-kangaroo {
+    position: relative;
+    z-index: 1;
+}
+
+.hop-shadow {
+    width: 70px;
+    height: 10px;
+    margin-top: -14px;
+    border-radius: 50%;
+    background: rgba(43, 33, 24, 0.25);
+}
+
+.hop-stage.is-hopping .hop-kangaroo {
+    animation: hop 1.5s ease-in-out;
+}
+
+.hop-stage.is-hopping .hop-shadow {
+    animation: hop-shadow 1.5s ease-in-out;
+}
+
+@keyframes hop {
+    0%   { transform: translateY(0) scale(1, 1); }
+    8%   { transform: translateY(0) scale(1.08, 0.9); }
+    25%  { transform: translateY(-40px) scale(0.95, 1.05); }
+    42%  { transform: translateY(0) scale(1.08, 0.9); }
+    50%  { transform: translateY(0) scale(1, 1); }
+    58%  { transform: translateY(0) scale(1.08, 0.9); }
+    75%  { transform: translateY(-40px) scale(0.95, 1.05); }
+    92%  { transform: translateY(0) scale(1.08, 0.9); }
+    100% { transform: translateY(0) scale(1, 1); }
+}
+
+@keyframes hop-shadow {
+    0%, 8%, 42%, 50%, 58%, 92%, 100% { transform: scale(1); opacity: 1; }
+    25%, 75% { transform: scale(0.6); opacity: 0.5; }
+}
+
+.legal-block table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #FFFFFF;
+}
+
+.legal-block th,
+.legal-block td {
+    text-align: left;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #C9B6A4;
+}
+
+.legal-block th {
+    background: #F3D9BF;
+}
+
+.legal-block caption {
+    text-align: left;
+    font-weight: 700;
+    padding-bottom: 0.5rem;
+}
+
+@media (max-width: 40rem) {
+    .facts {
+        grid-template-columns: 1fr;
+    }
+    .facts dd {
+        margin-bottom: 0.5rem;
+    }
+}
