@@ -47,7 +47,7 @@
         <h2 id="consent-title">Cookies &amp; Datenschutz</h2>
         <p>Diese Website speichert die Cookie-Auswahl im Browser. Mit Ihrer Einwilligung wird zusätzlich ein Statistik-Cookie mit einer Speicherdauer von 30 Tagen gesetzt. Die Einwilligung kann jederzeit über „Cookie-Einstellungen“ widerrufen werden. Nähere Informationen enthält die <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
 
-        <form class="consent-options" hidden>
+        <form class="consent-options">
             <fieldset>
                 <legend>Kategorien</legend>
                 <div class="checkbox-field">
@@ -64,8 +64,7 @@
         <div class="button-row consent-buttons">
             <button type="button" class="button" data-consent="all">Alle akzeptieren</button>
             <button type="button" class="button" data-consent="necessary">Nur notwendige</button>
-            <button type="button" class="button button-secondary" data-consent="settings" aria-expanded="false">Einstellungen</button>
-            <button type="button" class="button button-secondary" data-consent="save" hidden>Auswahl speichern</button>
+            <button type="button" class="button button-secondary" data-consent="save">Auswahl speichern</button>
         </div>`;
 
     const skipLink = document.querySelector(".skip-link");
@@ -75,19 +74,12 @@
         document.body.prepend(banner);
     }
 
-    const options = banner.querySelector(".consent-options");
     const statisticsBox = banner.querySelector("#consent-statistics");
-    const settingsButton = banner.querySelector('[data-consent="settings"]');
-    const saveButton = banner.querySelector('[data-consent="save"]');
     let lastFocus = null;
 
-    function openBanner(withSettings) {
+    function openBanner() {
         const consent = readConsent();
         statisticsBox.checked = !!(consent && consent.statistics);
-        options.hidden = !withSettings;
-        saveButton.hidden = !withSettings;
-        settingsButton.hidden = withSettings;
-        settingsButton.setAttribute("aria-expanded", String(withSettings));
         banner.hidden = false;
         document.body.classList.add("has-consent-banner");
     }
@@ -107,13 +99,12 @@
         if (action === "all") { saveConsent(true); closeBanner(); }
         if (action === "necessary") { saveConsent(false); closeBanner(); }
         if (action === "save") { saveConsent(statisticsBox.checked); closeBanner(); }
-        if (action === "settings") { openBanner(true); statisticsBox.focus(); }
     });
 
     document.querySelectorAll("[data-open-consent]").forEach((button) => {
         button.addEventListener("click", () => {
             lastFocus = button;
-            openBanner(true);
+            openBanner();
             banner.querySelector("h2").setAttribute("tabindex", "-1");
             banner.querySelector("h2").focus();
         });
@@ -123,6 +114,6 @@
     if (existing) {
         applyConsent(existing);
     } else {
-        openBanner(false);
+        openBanner();
     }
 })();
