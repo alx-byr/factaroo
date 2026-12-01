@@ -15,13 +15,13 @@ public class Jingle {
     public static void main(String[] args) throws IOException {
         List<double[]> parts = new ArrayList<>();
 
-        parts.add(hop(392, 784, 0.12));
-        parts.add(silence(0.05));
-        parts.add(hop(440, 880, 0.12));
+        parts.add(hop(392, 784, 0.18));
+        parts.add(silence(0.07));
+        parts.add(hop(440, 880, 0.18));
         parts.add(silence(0.08));
-        parts.add(tone(329.63, 0.16, 0.45, 8));
-        parts.add(tone(392.00, 0.16, 0.45, 8));
-        parts.add(tone(523.25, 0.6, 0.5, 5));
+        parts.add(tone(523.25, 0.16, 0.45, 8));
+        parts.add(tone(659.25, 0.16, 0.45, 8));
+        parts.add(tone(783.99, 0.6, 0.5, 5));
 
         double[] signal = concat(parts);
         normalize(signal, 0.8);
@@ -55,8 +55,8 @@ public class Jingle {
             phase += 2 * Math.PI * freq / SAMPLE_RATE;
             double envelope = Math.sin(Math.PI * t / dur);
             s[i] = 0.35 * envelope * (Math.sin(phase)
-                    + 0.4 * Math.sin(2 * phase)
-                    + 0.15 * Math.sin(3 * phase));
+                    + 0.2 * Math.sin(2 * phase)
+                    + 0.03 * Math.sin(3 * phase));
         }
         return s;
     }
