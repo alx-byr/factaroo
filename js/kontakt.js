@@ -26,7 +26,7 @@ form.addEventListener("submit", (event) => {
     }
 
     form.hidden = true;
-    result.textContent = "Danke für deine Nachricht! (Demo – es wurde nichts verschickt.)";
+    result.textContent = "Danke für deine Nachricht! Wir melden uns in der Regel innerhalb von zwei Werktagen.";
     result.hidden = false;
     result.setAttribute("tabindex", "-1");
     result.focus();
