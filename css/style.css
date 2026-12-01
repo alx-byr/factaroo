@@ -113,7 +113,6 @@ footer nav ul {
     margin-bottom: 1rem;
 }
 
-/* ---------- Typografie & Abschnitte ---------- */
 h1, h2, h3 {
     line-height: 1.2;
 }
@@ -130,7 +129,6 @@ section {
     font-size: 0.95rem;
 }
 
-/* ---------- Buttons ---------- */
 .button {
     display: inline-block;
     background: var(--primary);
@@ -166,7 +164,6 @@ section {
     margin-top: 1.5rem;
 }
 
-/* ---------- Startseite ---------- */
 .hero {
     display: flex;
     flex-wrap: wrap;
@@ -221,7 +218,6 @@ section {
     padding: 1rem 1.5rem;
 }
 
-/* ---------- Shop ---------- */
 .plan-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
@@ -335,7 +331,6 @@ section {
     display: none !important;
 }
 
-/* ---------- Platzhalter (werden am Ende durch eigene Texte ersetzt) ---------- */
 .placeholder {
     border: 2px dashed #8A7666;
     border-radius: 8px;
@@ -347,7 +342,6 @@ section {
     font-style: italic;
 }
 
-/* ---------- Rechtsseiten (Impressum, Datenschutz, Lizenz, Medien, Barrierefreiheit) ---------- */
 .legal {
     max-width: 48rem;
 }
@@ -436,7 +430,6 @@ section {
     }
 }
 
-/* ---------- Über uns ---------- */
 .facts {
     display: grid;
     grid-template-columns: max-content 1fr;
@@ -509,7 +502,6 @@ section {
     align-self: flex-start;
 }
 
-/* Bewegungsmarke */
 .hop-stage {
     position: relative;
     flex-direction: column;
@@ -586,7 +578,6 @@ section {
     }
 }
 
-/* ---------- Kontakt ---------- */
 .contact-layout {
     display: grid;
     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
@@ -654,8 +645,6 @@ section {
     }
 }
 
-
-/* ---------- Cookie-Banner ---------- */
 .consent-banner {
     position: fixed;
     left: 1rem;
@@ -694,7 +683,6 @@ section {
     margin-top: 1rem;
 }
 
-/* Platz schaffen, damit der Banner den Footer nicht dauerhaft verdeckt */
 body.has-consent-banner {
     padding-bottom: 16rem;
 }

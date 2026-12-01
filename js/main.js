@@ -1,4 +1,3 @@
-// Mock-Warenkorb: keine echte Bestellung, keine Datenübertragung
 const cartStatus = document.getElementById("cart-status");
 const cartItem = document.getElementById("cart-item");
 const checkout = document.getElementById("checkout");
@@ -10,7 +9,6 @@ document.querySelectorAll(".add-to-cart").forEach((button) => {
         const price = button.dataset.price;
         cartItem.textContent = `${plan} – ${price}`;
         cartStatus.textContent = `${plan} wurde in den Warenkorb gelegt.`;
-        // Gratis-Tarif: zweite Checkbox ausblenden, andere Button-Beschriftung
         const isFree = price.startsWith("0");
         const widerrufField = document.getElementById("widerruf-field");
         widerrufField.hidden = isFree;

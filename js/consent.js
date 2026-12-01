@@ -1,6 +1,3 @@
-// Cookie-Einwilligung (Mock) + Analyse-Tool (Mock)
-// - Notwendige Speicherung: nur die Einwilligungs-Entscheidung selbst (localStorage "factaroo-consent")
-// - Statistik: wird NUR nach Einwilligung "aktiviert" (Mock: setzt ein Cookie und schreibt in die Konsole, sendet nichts)
 (function () {
     const STORAGE_KEY = "factaroo-consent";
     const ANALYTICS_COOKIE = "factaroo_mock_analytics";
@@ -17,7 +14,7 @@
         const consent = { necessary: true, statistics: statistics, date: new Date().toISOString() };
         try {
             localStorage.setItem(STORAGE_KEY, JSON.stringify(consent));
-        } catch (e) { /* Speichern nicht möglich – Banner erscheint beim nächsten Besuch erneut */ }
+        } catch (e) {}
         applyConsent(consent);
     }
 
@@ -42,14 +39,12 @@
         document.cookie = `${ANALYTICS_COOKIE}=; max-age=0; path=/; SameSite=Lax`;
     }
 
-    // ---------- Banner ----------
     const banner = document.createElement("section");
     banner.className = "consent-banner";
     banner.setAttribute("aria-labelledby", "consent-title");
     banner.hidden = true;
     banner.innerHTML = `
         <h2 id="consent-title">Cookies &amp; Datenschutz</h2>
-        <!-- TODO Rechtstext: Banner-Text (Basis: Folien Datenschutz, Cookies) -->
         <p class="placeholder">Platzhalter: Hinweistext zu Cookies – Text folgt. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
 
         <form class="consent-options" hidden>
@@ -115,7 +110,6 @@
         if (action === "settings") { openBanner(true); statisticsBox.focus(); }
     });
 
-    // Footer-Link "Cookie-Einstellungen": Einwilligung jederzeit ändern/widerrufen
     document.querySelectorAll("[data-open-consent]").forEach((button) => {
         button.addEventListener("click", () => {
             lastFocus = button;

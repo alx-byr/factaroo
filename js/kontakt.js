@@ -1,4 +1,3 @@
-// Kontaktformular (Mock): prüft die Eingaben, verschickt aber nichts
 const form = document.getElementById("contact");
 const result = document.getElementById("contact-result");
 
@@ -23,7 +22,7 @@ form.addEventListener("submit", (event) => {
     });
 
     if (firstInvalid) {
-        firstInvalid.focus();   // Fokus auf das erste fehlerhafte Feld (WCAG 3.3.1)
+        firstInvalid.focus();
         return;
     }
 

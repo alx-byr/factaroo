@@ -1,68 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="logo-title">
     <title id="logo-title">Factaroo-Maskottchen (ohne Kreis)</title>
 
-    <!-- Schwanz: wird zur Spitze duenner, Spitze abgerundet -->
     <path d="M128 142 Q160 140 170 108 A3.5 3.5 0 0 1 177 110 Q174 160 126 168 Z" fill="#B4532A" stroke="#9A4521" stroke-width="2.5" stroke-linejoin="round"/>
 
-    <!-- Hinterfuesse -->
     <ellipse cx="68" cy="178" rx="18" ry="7" fill="#9A4521" transform="rotate(-10 68 178)"/>
     <ellipse cx="132" cy="178" rx="18" ry="7" fill="#9A4521" transform="rotate(10 132 178)"/>
 
-    <!-- Oberschenkel -->
     <ellipse cx="68" cy="156" rx="15" ry="21" fill="#B4532A" stroke="#9A4521" stroke-width="2.5"/>
     <ellipse cx="132" cy="156" rx="15" ry="21" fill="#B4532A" stroke="#9A4521" stroke-width="2.5"/>
 
-    <!-- Koerper -->
     <path d="M100 98 Q72 100 66 132 Q62 172 100 172 Q138 172 134 132 Q128 100 100 98 Z" fill="#B4532A" stroke="#9A4521" stroke-width="2.5"/>
-    <!-- Bauch -->
     <path d="M100 112 Q86 114 85 138 Q84 162 100 163 Q116 162 115 138 Q114 114 100 112 Z" fill="#F3D9BF"/>
 
-    <!-- Beutel (liegt hinter den Pfoten) -->
     <path d="M84 144 Q100 176 116 144 Q108 150 100 150 Q92 150 84 144 Z" fill="#E3BE98" stroke="#C99B6E" stroke-width="1.5"/>
 
-    <!-- Vorderpfoten (je 2 Linien: dunkle breite = Outline, helle schmale darueber) -->
     <path d="M80 118 Q78 134 86 144" stroke="#9A4521" stroke-width="13" stroke-linecap="round" fill="none"/>
     <path d="M80 118 Q78 134 86 144" stroke="#B4532A" stroke-width="8" stroke-linecap="round" fill="none"/>
     <path d="M120 118 Q122 134 114 144" stroke="#9A4521" stroke-width="13" stroke-linecap="round" fill="none"/>
     <path d="M120 118 Q122 134 114 144" stroke="#B4532A" stroke-width="8" stroke-linecap="round" fill="none"/>
 
-    <!-- Gluehbirne (liegt ueber den Pfoten, auf 75 % verkleinert) -->
     <g transform="translate(100 135) scale(0.75) translate(-100 -135)">
-        <!-- Leuchtstrahlen -->
         <path d="M100 113 L100 106 M86 120 L81 115 M114 120 L119 115 M83 132 L77 132 M117 132 L123 132" stroke="#E8A33D" stroke-width="3" stroke-linecap="round"/>
-        <!-- Glaskolben -->
         <path d="M93 140 Q87 135 88 128 Q90 118 100 118 Q110 118 112 128 Q113 135 107 140 L106 145 L94 145 Z" fill="#E8A33D" stroke="#C98420" stroke-width="1.5" stroke-linejoin="round"/>
-        <!-- Glanzpunkt -->
         <path d="M93 128 Q94 123 98 122" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.8"/>
-        <!-- Gluehfaden -->
         <path d="M97 144 L97 135 Q100 130 103 135 L103 144" stroke="#9A4521" stroke-width="1.5" fill="none"/>
-        <!-- Schraubsockel -->
         <rect x="94" y="145" width="12" height="7" rx="2" fill="#2B2118"/>
         <path d="M95 148 L105 148" stroke="#6B5A4A" stroke-width="1"/>
     </g>
 
-    <!-- Ohren -->
     <ellipse cx="80" cy="34" rx="9" ry="28" fill="#B4532A" stroke="#9A4521" stroke-width="2.5" transform="rotate(-12 80 34)"/>
     <ellipse cx="80" cy="37" rx="4.5" ry="19" fill="#F3D9BF" transform="rotate(-12 80 37)"/>
     <ellipse cx="120" cy="34" rx="9" ry="28" fill="#B4532A" stroke="#9A4521" stroke-width="2.5" transform="rotate(12 120 34)"/>
     <ellipse cx="120" cy="37" rx="4.5" ry="19" fill="#F3D9BF" transform="rotate(12 120 37)"/>
 
-    <!-- Kopf -->
     <path d="M100 52 Q130 52 130 76 Q130 92 114 104 Q107 110 100 110 Q93 110 86 104 Q70 92 70 76 Q70 52 100 52 Z" fill="#B4532A" stroke="#9A4521" stroke-width="2.5"/>
-    <!-- Schnauze -->
     <ellipse cx="100" cy="96" rx="13" ry="14" fill="#F3D9BF"/>
-    <!-- Nase -->
     <ellipse cx="100" cy="89" rx="6" ry="4.5" fill="#2B2118"/>
-    <!-- Laecheln -->
     <path d="M100 94 L100 98 M93 99 Q100 105 107 99" stroke="#2B2118" stroke-width="2.5" stroke-linecap="round" fill="none"/>
 
-    <!-- Augen -->
     <circle cx="87" cy="74" r="7" fill="#2B2118"/>
     <circle cx="113" cy="74" r="7" fill="#2B2118"/>
     <circle cx="89.5" cy="71.5" r="2.5" fill="#FFFFFF"/>
     <circle cx="115.5" cy="71.5" r="2.5" fill="#FFFFFF"/>
 
-    <!-- Wangen -->
     <ellipse cx="78" cy="88" rx="5" ry="3" fill="#E8A33D" opacity="0.7"/>
     <ellipse cx="122" cy="88" rx="5" ry="3" fill="#E8A33D" opacity="0.7"/>
 </svg>
