@@ -26,7 +26,7 @@ if (checkout) {
         event.preventDefault();
         checkout.hidden = true;
         cartStatus.textContent = "Dein Warenkorb ist leer.";
-        result.textContent = "Danke! Deine Bestellung wurde (zu Demozwecken) entgegengenommen. Es wurde nichts verrechnet.";
+        result.textContent = "Vielen Dank für Ihre Bestellung. Der Lizenzschlüssel wird an die angegebene E-Mail-Adresse gesendet.";
         result.hidden = false;
     });
 }
