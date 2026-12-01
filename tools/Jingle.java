@@ -54,7 +54,9 @@ public class Jingle {
             double freq = f0 + (f1 - f0) * i / n;
             phase += 2 * Math.PI * freq / SAMPLE_RATE;
             double envelope = Math.sin(Math.PI * t / dur);
-            s[i] = 0.35 * envelope * Math.sin(phase);
+            s[i] = 0.35 * envelope * (Math.sin(phase)
+                    + 0.4 * Math.sin(2 * phase)
+                    + 0.15 * Math.sin(3 * phase));
         }
         return s;
     }
