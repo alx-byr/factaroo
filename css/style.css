@@ -53,6 +53,11 @@ a {
     text-decoration: none;
 }
 
+.brand img {
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px var(--bg);
+}
+
 .brand {
     display: flex;
     align-items: center;
@@ -578,5 +583,73 @@ section {
     }
     .facts dd {
         margin-bottom: 0.5rem;
+    }
+}
+
+/* ---------- Kontakt ---------- */
+.contact-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+}
+
+.contact-form,
+.contact-info {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+
+.contact-form h2,
+.contact-info h2 {
+    margin-top: 0;
+}
+
+.contact-form .form-field {
+    max-width: none;
+}
+
+.form-field select,
+.form-field textarea {
+    font: inherit;
+    padding: 0.5rem;
+    border: 2px solid #8A7666;
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: var(--text);
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+[aria-invalid="true"] {
+    border-color: #B3261E !important;
+}
+
+.field-error {
+    color: #B3261E;
+    font-weight: 700;
+    margin: 0.25rem 0 0;
+}
+
+.contact-info address {
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+@media (max-width: 50rem) {
+    .contact-layout {
+        grid-template-columns: 1fr;
     }
 }

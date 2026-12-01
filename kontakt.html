@@ -26,7 +26,67 @@
 
 <main id="main">
     <h1>Kontakt</h1>
-    <p>Diese Seite ist in Arbeit.</p>
+    <p class="lead">Fragen zu Factaroo, deinem Abo oder einem Fakt, der dir komisch vorkommt? Schreib uns – wir melden uns in der Regel innerhalb von zwei Werktagen.</p>
+
+    <div class="contact-layout">
+        <section aria-labelledby="formular" class="contact-form">
+            <h2 id="formular">Nachricht schreiben</h2>
+            <p class="note">Pflichtfelder sind mit <span aria-hidden="true">*</span><span class="visually-hidden">Stern</span> markiert.</p>
+
+            <form id="contact" novalidate>
+                <div class="form-field">
+                    <label for="name">Name <span aria-hidden="true">*</span></label>
+                    <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+                    <p class="field-error" id="name-error" hidden>Bitte gib deinen Namen ein.</p>
+                </div>
+
+                <div class="form-field">
+                    <label for="contact-email">E-Mail-Adresse <span aria-hidden="true">*</span></label>
+                    <input type="email" id="contact-email" name="email" autocomplete="email" required aria-describedby="email-error">
+                    <p class="field-error" id="email-error" hidden>Bitte gib eine gültige E-Mail-Adresse ein, z. B. name@beispiel.at.</p>
+                </div>
+
+                <div class="form-field">
+                    <label for="topic">Worum geht es?</label>
+                    <select id="topic" name="topic">
+                        <option>Allgemeine Frage</option>
+                        <option>Abo &amp; Bezahlung</option>
+                        <option>Technisches Problem</option>
+                        <option>Fehler in einem Fakt melden</option>
+                        <option>Barrierefreiheit</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="message">Nachricht <span aria-hidden="true">*</span></label>
+                    <textarea id="message" name="message" rows="6" required aria-describedby="message-error"></textarea>
+                    <p class="field-error" id="message-error" hidden>Bitte schreib uns eine Nachricht.</p>
+                </div>
+
+                <div class="checkbox-field">
+                    <input type="checkbox" id="privacy" name="privacy" required aria-describedby="privacy-error">
+                    <!-- TODO Rechtstext: Hinweis/Einwilligung Datenverarbeitung Kontaktformular (Basis: Folien Datenschutz) -->
+                    <label for="privacy" class="placeholder-inline">Platzhalter: Hinweis zur <a href="datenschutz.html">Datenverarbeitung</a> – Text folgt. <span aria-hidden="true">*</span></label>
+                </div>
+                <p class="field-error" id="privacy-error" hidden>Bitte bestätige dieses Feld.</p>
+
+                <button type="submit" class="button">Nachricht senden</button>
+            </form>
+
+            <p id="contact-result" class="success" aria-live="polite" hidden></p>
+        </section>
+
+        <section aria-labelledby="direkt" class="contact-info">
+            <h2 id="direkt">Direkt erreichen</h2>
+            <!-- TODO: Kontaktdaten müssen mit dem Impressum übereinstimmen (fiktive Daten, gemeinsam festlegen) -->
+            <address class="placeholder">
+                Platzhalter: Firmenname, Anschrift, E-Mail, Telefon – folgt (identisch mit Impressum).
+            </address>
+            <p>Mehr über uns findest du auf der Seite <a href="about.html">Über uns</a>.</p>
+        </section>
+    </div>
+
+    <p class="note">Hinweis: Dies ist ein Übungsprojekt. Das Formular verschickt keine Daten.</p>
 </main>
 
 <footer>
@@ -41,5 +101,6 @@
     </nav>
     <p>© 2026 Factaroo GmbH</p>
 </footer>
+<script src="js/kontakt.js"></script>
 </body>
 </html>
