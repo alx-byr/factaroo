@@ -45,18 +45,18 @@
     banner.hidden = true;
     banner.innerHTML = `
         <h2 id="consent-title">Cookies &amp; Datenschutz</h2>
-        <p>Wir speichern Ihre Cookie-Auswahl im Browser. Wenn Sie einwilligen, setzen wir zusätzlich ein Statistik-Cookie für 30 Tage, um zu sehen, welche Seiten aufgerufen werden. Sie können die Einwilligung jederzeit über „Cookie-Einstellungen“ widerrufen. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+        <p>Diese Website speichert die Cookie-Auswahl im Browser. Mit Ihrer Einwilligung wird zusätzlich ein Statistik-Cookie mit einer Speicherdauer von 30 Tagen gesetzt. Die Einwilligung kann jederzeit über „Cookie-Einstellungen“ widerrufen werden. Nähere Informationen enthält die <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
 
         <form class="consent-options" hidden>
             <fieldset>
                 <legend>Kategorien</legend>
                 <div class="checkbox-field">
                     <input type="checkbox" id="consent-necessary" checked disabled>
-                    <label for="consent-necessary"><strong>Notwendig</strong> – speichert Ihre Cookie-Auswahl (immer aktiv)</label>
+                    <label for="consent-necessary"><strong>Notwendig</strong> – Speicherung der Cookie-Auswahl (immer aktiv)</label>
                 </div>
                 <div class="checkbox-field">
                     <input type="checkbox" id="consent-statistics">
-                    <label for="consent-statistics"><strong>Statistik</strong> – zählt Seitenaufrufe; 30 Tage; keine Weitergabe an Dritte</label>
+                    <label for="consent-statistics"><strong>Statistik</strong> – Auswertung der Seitenaufrufe; Speicherdauer 30 Tage; keine Weitergabe an Dritte</label>
                 </div>
             </fieldset>
         </form>
