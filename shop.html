@@ -26,7 +26,90 @@
 
 <main id="main">
     <h1>Shop</h1>
-    <p>Diese Seite ist in Arbeit.</p>
+    <p class="lead">Starte kostenlos mit einem Thema. Mit Premium schaltest du alle Themen und Funktionen frei.</p>
+
+    <section aria-labelledby="tarife">
+        <h2 id="tarife">Unsere Tarife</h2>
+        <div class="plan-grid">
+            <article class="plan" aria-labelledby="plan-free">
+                <h3 id="plan-free">Free</h3>
+                <p class="price">0 €</p>
+                <ul class="feature-list">
+                    <li>1 Thema deiner Wahl</li>
+                    <li>Täglicher Fakt</li>
+                    <li>Tägliche Erinnerung</li>
+                </ul>
+                <button type="button" class="button add-to-cart" data-plan="Factaroo Free" data-price="0,00 €">Free wählen</button>
+            </article>
+
+            <article class="plan plan-featured" aria-labelledby="plan-premium">
+                <p class="badge">Beliebt</p>
+                <h3 id="plan-premium">Premium</h3>
+                <p class="price">4,99 € <span>pro Monat</span></p>
+                <p class="price-alt">oder 39,99 € pro Jahr (spart rund 33 %)</p>
+                <ul class="feature-list">
+                    <li>Alle 12 Themen</li>
+                    <li>Täglicher Fakt</li>
+                    <li>Mini-Quiz &amp; Streaks</li>
+                    <li>Archiv aller bisherigen Fakten</li>
+                    <li>Offline-Modus</li>
+                </ul>
+                <div class="button-row">
+                    <button type="button" class="button add-to-cart" data-plan="Factaroo Premium (monatlich)" data-price="4,99 € / Monat">Monatlich wählen</button>
+                    <button type="button" class="button button-secondary add-to-cart" data-plan="Factaroo Premium (jährlich)" data-price="39,99 € / Jahr">Jährlich wählen</button>
+                </div>
+            </article>
+        </div>
+        <p class="note">Alle Preise inkl. 20 % USt. Das Abo verlängert sich automatisch und ist jederzeit zum Ende der Laufzeit kündbar.</p>
+    </section>
+
+    <section aria-labelledby="themen">
+        <h2 id="themen">Verfügbare Themen</h2>
+        <ul class="topic-list">
+            <li>Geschichte</li>
+            <li>Astronomie</li>
+            <li>Psychologie</li>
+            <li>Wirtschaft</li>
+            <li>Biologie</li>
+            <li>Kunst &amp; Architektur</li>
+            <li>Philosophie</li>
+            <li>Technik</li>
+            <li>Geografie</li>
+            <li>Sprache &amp; Wörter</li>
+            <li>Ernährung</li>
+            <li>Musik</li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="warenkorb" class="cart">
+        <h2 id="warenkorb">Warenkorb</h2>
+        <p id="cart-status" aria-live="polite">Dein Warenkorb ist leer.</p>
+
+        <form id="checkout" hidden>
+            <p><strong>Ausgewählt:</strong> <span id="cart-item"></span></p>
+
+            <div class="form-field">
+                <label for="email">E-Mail-Adresse (für dein Konto)</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+
+            <div class="checkbox-field">
+                <input type="checkbox" id="agb" name="agb" required>
+                <label for="agb">Ich akzeptiere die <a href="lizenz.html">Lizenzbedingungen (EULA)</a> und habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen.</label>
+            </div>
+
+            <div class="checkbox-field" id="widerruf-field">
+                <input type="checkbox" id="widerruf" name="widerruf" required>
+                <label for="widerruf">Ich stimme zu, dass Factaroo vor Ablauf der Widerrufsfrist mit der Bereitstellung der digitalen Inhalte beginnt. Mir ist bekannt, dass ich damit mein Rücktrittsrecht verliere (§ 18 Abs. 1 Z 11 FAGG).</label>
+            </div>
+
+            <button type="submit" class="button" id="order-button">Zahlungspflichtig bestellen</button>
+        </form>
+
+        <p id="order-result" class="success" aria-live="polite" hidden></p>
+    </section>
+
+    <p class="note">Hinweis: Dies ist ein Übungsprojekt. Es werden keine echten Bestellungen ausgeführt und keine Daten übertragen.</p>
 </main>
 
 <footer>
@@ -41,5 +124,6 @@
     </nav>
     <p>© 2026 Factaroo GmbH</p>
 </footer>
+<script src="js/main.js"></script>
 </body>
 </html>
